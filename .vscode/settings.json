@@ -1,0 +1,9 @@
+{
+    "Lua.workspace.ignoreDir": [
+        ".vscode",
+        ".build"
+    ],
+    "Lua.runtime.version": "Lua 5.3",
+    "Codegeex.SidebarUI.LanguagePreference": "English",
+    "Codegeex.CommitMessage.LanguagePreference": "English"
+}
